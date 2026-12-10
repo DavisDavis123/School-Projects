@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire Catalogue | MarakiM Events</title>
+<meta name="description" content="Browse equipment available to hire from MarakiM Events — furniture, tableware, tents, décor, lighting and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="../index.html" class="logo">
+      <span class="logo-m">Maraki<span class="logo-m-accent">M</span></span>
+      <span class="logo-events">Events</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#services">Services</a>
+      <a href="hire-catalogue.html" class="active">Hire Catalogue</a>
+      <a href="quotes.html">Quotes</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">Hire Catalogue</span>
+  </nav>
+
+  <section class="page-intro">
+    <h1>Hire Catalogue</h1>
+    <p>Furniture, tableware, tents and décor available to hire on their own — perfect if you're styling the event yourself and just need the equipment.</p>
+  </section>
+
+  <section class="catalogue-layout">
+
+    <div class="catalogue-main">
+
+      <div class="category-filters" id="categoryFilters" role="tablist" aria-label="Filter by category"></div>
+
+      <div class="hire-grid" id="hireGrid"></div>
+
+      <div class="custom-request-card">
+        <h3>Can't find what you're looking for?</h3>
+        <p>Tell us the item and we'll add it to your enquiry alongside everything else you've selected.</p>
+        <form id="customRequestForm" class="custom-request-form">
+          <div class="form-row">
+            <label for="customItemName">Item name</label>
+            <input type="text" id="customItemName" placeholder="e.g. Popcorn Machine" required>
+          </div>
+          <div class="form-row">
+            <label for="customItemQty">Quantity</label>
+            <input type="number" id="customItemQty" min="1" value="1" required>
+          </div>
+          <div class="form-row">
+            <label for="customItemNote">Notes (optional)</label>
+            <input type="text" id="customItemNote" placeholder="Any details we should know">
+          </div>
+          <button type="submit" class="btn btn-primary">Add to Enquiry</button>
+        </form>
+      </div>
+
+    </div>
+
+    <aside class="enquiry-panel" id="enquiryPanel">
+      <h2>Your Enquiry</h2>
+      <p class="enquiry-empty" id="enquiryEmpty">No items selected yet. Add items from the catalogue to build your enquiry.</p>
+      <ul class="enquiry-list" id="enquiryList"></ul>
+      <div class="enquiry-actions">
+        <a href="quotes.html" class="btn btn-primary" id="continueToQuote">Continue to Quote</a>
+        <button class="btn-text" id="clearEnquiry" type="button">Clear all</button>
+      </div>
+    </aside>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <span class="footer-logo">MarakiM Events</span>
+      <p>Your desire is our passion.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="../index.html">Home</a>
+      <a href="../index.html#services">Services</a>
+      <a href="hire-catalogue.html">Hire Catalogue</a>
+      <a href="quotes.html">Quotes</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <a href="tel:+27000000000">+27 00 000 0000</a>
+      <a href="mailto:hello@marakimevents.co.za">hello@marakimevents.co.za</a>
+      <span>Pretoria, Gauteng, South Africa</span>
+    </div>
+    <div class="footer-col">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="#" aria-label="MarakiM Events on Instagram">Instagram</a>
+        <a href="#" aria-label="MarakiM Events on Facebook">Facebook</a>
+        <a href="#" aria-label="MarakiM Events on TikTok">TikTok</a>
+        <a href="#" aria-label="MarakiM Events on WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 MarakiM Events. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/hire-data.js"></script>
+<script src="../js/enquiry-store.js"></script>
+<script src="../js/script.js"></script>
+<script src="../js/hire-catalogue.js"></script>
+</body>
+</html>

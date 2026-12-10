@@ -1,0 +1,11 @@
+Model Information:
+* title:	Battery Bank
+* source:	https://sketchfab.com/3d-models/battery-bank-da6a331e502d4961b1c88317af2ee72b
+* author:	Mohd_Tauheed (https://sketchfab.com/Mohd_Tauheed)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Battery Bank" (https://sketchfab.com/3d-models/battery-bank-da6a331e502d4961b1c88317af2ee72b) by Mohd_Tauheed (https://sketchfab.com/Mohd_Tauheed) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
